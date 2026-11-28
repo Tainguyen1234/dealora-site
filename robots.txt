@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://tainguyen1234.github.io/dealora-site/sitemap.xml
